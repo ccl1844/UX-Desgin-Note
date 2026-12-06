@@ -9,7 +9,9 @@ How users feel about interacting with or experience product
    ->How? Research, collect evidence.
 
    No need to be enjoyable in functional side, but add enjoyable design enhance user's feelings about experience.
-5. **Useful:** the design intentionally solves a user problem that the designer has identified. The design should **solve users' problems**
+5. **Useful:** the design intentionally solves a user problem that the designer has identified.
+
+   The design should **solve users' problems**
 **Usable vs Useful**
 
 Iuseful and usable have different meanings. A product that is useful isn’t always usable.
@@ -18,7 +20,7 @@ Usability: refers to the product working well and being easy to use,
 
 Usefulness: refers directly to the ability to solve user problems.
 
-**Example of good user experience: food ordering app**
+## **Example of good user experience: food ordering app**
 - Usable
   
   “Add to cart,” “Back to browse,” and “Checkout” buttons ->clearly indicate what will happen next when users interact with them
