@@ -1,6 +1,6 @@
 # **Module 1**
 ## **User Experience:**
-### How users feel about interacting with or experience product
+How users feel about interacting with or experience product
 ## **To make good user experience, product should be:**
 1. **Usable:** 產品用途清晰並方便使用
 2. **Equitable:** 考慮多元背景的使用者需求
