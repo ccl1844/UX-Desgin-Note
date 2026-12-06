@@ -12,7 +12,8 @@ How users feel about interacting with or experience product
 5. **Useful:** the design intentionally solves a user problem that the designer has identified.
 
    The design should **solve users' problems**
-**Usable vs Useful**
+   
+## **Usable vs Useful**
 
 Iuseful and usable have different meanings. A product that is useful isn’t always usable.
 
