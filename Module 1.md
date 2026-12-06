@@ -13,13 +13,13 @@ How users feel about interacting with or experience product
 
    The design should **solve users' problems**
    
-## **Usable vs Useful**
+### **Usable vs Useful**
 
-Iuseful and usable have different meanings. A product that is useful isn’t always usable.
+Useful and usable have different meanings. A product that is useful isn’t always usable.
 
-Usability: refers to the product working well and being easy to use,
+**Usability:** refers to the product working well and being easy to use,
 
-Usefulness: refers directly to the ability to solve user problems.
+**Usefulness:** refers directly to the ability to solve user problems.
 
 ## **Example of good user experience: food ordering app**
 - Usable
